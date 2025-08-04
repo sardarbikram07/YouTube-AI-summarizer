@@ -103,7 +103,7 @@ async def summarize_youtube_video(url: str = Query(..., description="The YouTube
     """
    
     if not os.environ.get("GEMINI_API_KEY"):
-        os.environ["GEMINI_API_KEY"] = "AIzaSyBdTUTNQ_K74nj-Sp08vDw6bXlBOifPLg4" 
+        os.environ["GEMINI_API_KEY"] = " PLACE YOUR GEMINI API KEY" 
         print("Using hardcoded API key (for demonstration/local testing)...")
 
     try:
